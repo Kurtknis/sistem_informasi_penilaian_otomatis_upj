@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f6f9;
+  color: #1f2937;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.app-shell {
+  min-height: 100vh;
+}
+
+.app-sidebar {
+  background: #172033;
+  min-height: 100vh;
+}
+
+.app-sidebar .nav-link {
+  color: #cbd5e1;
+  border-radius: 0.5rem;
+  font-weight: 500;
+}
+
+.app-sidebar .nav-link:hover,
+.app-sidebar .nav-link.active {
+  color: #ffffff;
+  background: #2563eb;
+}
+
+.app-navbar {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.content-card {
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 0.5rem 1.25rem rgba(15, 23, 42, 0.06);
+}
+
+.table thead th {
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.empty-state {
+  min-height: 160px;
+}
+
+@media (max-width: 991.98px) {
+  .app-sidebar {
+    min-height: auto;
+  }
+}

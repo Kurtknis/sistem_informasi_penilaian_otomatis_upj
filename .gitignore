@@ -1,0 +1,7 @@
+composer.phar
+backend/vendor/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+*.log
